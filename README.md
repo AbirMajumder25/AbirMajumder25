@@ -21,9 +21,9 @@ I like building data and NLP tools that answer real questions, from retrieval pi
 
 ## Tech stack
 
-**Languages:** Python · JavaScript · SQL
-**Data & ML:** pandas · NumPy · scikit-learn · Hugging Face Transformers · NLTK · gensim · TensorFlow/Keras
-**Web & tools:** FastAPI · Node.js · React · MongoDB · SQLite · Docker · Git
+- **Languages:** Python · JavaScript · SQL
+- **Data & ML:** pandas · NumPy · scikit-learn · Hugging Face Transformers · NLTK · gensim · TensorFlow/Keras
+- **Web & tools:** FastAPI · Node.js · React · MongoDB · SQLite · Docker · Git
 
 ## Contact
 
