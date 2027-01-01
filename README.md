@@ -3,13 +3,14 @@
 M.Sc. **Web Engineering** student at **Technische Universität Chemnitz**, Germany, with a B.Tech in Computer Science (AI & Machine Learning) from SRM Institute of Science and Technology.
 I like building data and NLP tools that answer real questions, from retrieval pipelines for LLMs to automated reports.
 
-🔍 Looking for a **working student role in data science, AI or software development** from January 2027.
+🔍 Looking for a **working student role in data science, AI or software development**, available now.
 
 ## Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
 | [**Support Ticket Assistant (RAG)**](https://github.com/AbirMajumder25/support-ticket-assistant) | Answers IT support questions from similar past tickets; compares 6 retrieval setups (best: 95% precision) | Python, FastAPI, SQLite, BM25, Docker |
+| [**Vulnerability Intelligence Tracker**](https://github.com/AbirMajumder25/vuln-intel-tracker) | Collects NVD, CISA KEV and EPSS data, tracks EPSS changes over time, ranks CVEs with explainable rules and checks data quality | Python, PostgreSQL, FastAPI, Docker |
 | [**Invoice & Payment Reconciliation**](https://github.com/AbirMajumder25/invoice-reconciliation) | Reads CAMT.053 bank statements, matches 98% of payments to invoices, writes an Excel report and payment reminders | Python, pandas, openpyxl |
 | [**Text Summarization with DistilBERT + Phi-2**](https://github.com/AbirMajumder25/Text-Summarization-using-DistilBERT-Phi-2-) | Abstractive summarization with a DistilBERT encoder and a Phi-2 decoder, evaluated with ROUGE | Hugging Face Transformers |
 | [**Topic Modeling**](https://github.com/AbirMajumder25/Topic-Modeling) | Compares LDA, NMF and LSA topic models and recommends articles with TF-IDF | scikit-learn, gensim, NLTK |
@@ -23,7 +24,7 @@ I like building data and NLP tools that answer real questions, from retrieval pi
 
 - **Languages:** Python · JavaScript · SQL
 - **Data & ML:** pandas · NumPy · scikit-learn · Hugging Face Transformers · NLTK · gensim · TensorFlow/Keras
-- **Web & tools:** FastAPI · Node.js · React · MongoDB · SQLite · Docker · Git
+- **Web & tools:** FastAPI · Node.js · React · MongoDB · PostgreSQL · SQLite · Docker · Git
 
 ## Contact
 
